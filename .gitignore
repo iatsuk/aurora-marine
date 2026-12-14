@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pio/
+build/
+.env*
+secrets.*
+private/
+output/
+*.gpx
+*.kml
+*.n2k
+*.log
+*.csv
+!examples/demo.csv
